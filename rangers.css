@@ -1,0 +1,87 @@
+/* style.css */
+
+/* Smooth out background and body */
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    background: #f9fafb;
+    color: #374151;
+  }
+  
+  /* Navbar enhancement */
+  nav {
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  }
+  
+  /* Navbar title */
+  nav h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+  
+  /* Navbar buttons */
+  nav button {
+    transition: color 0.3s;
+    font-weight: 500;
+  }
+  
+  nav button:hover {
+    color: #2563eb; /* blue-600 */
+  }
+  
+  /* Card Style */
+  main > div {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  main > div:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.08);
+  }
+  
+  /* Headings inside cards */
+  main h2 {
+    display: flex;
+    align-items: center;
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  /* Buttons */
+  #simulateBtn {
+    font-weight: 600;
+    transition: background-color 0.3s, transform 0.2s;
+  }
+  
+  #simulateBtn:hover {
+    transform: scale(1.02);
+  }
+  
+  /* Appliance and Fault List Cards */
+  #applianceList > div, #faultList > div {
+    transition: background-color 0.3s ease, transform 0.2s ease;
+  }
+  
+  #applianceList > div:hover, #faultList > div:hover {
+    transform: translateX(4px);
+  }
+  
+  /* Chart canvas spacing */
+  canvas {
+    margin-top: 1rem;
+  }
+  
+  /* Small text elements */
+  p.text-sm {
+    color: #6b7280;
+  }
+  
+  /* Responsive padding */
+  @media (max-width: 768px) {
+    nav .flex {
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+  }
+  
